@@ -1,16 +1,16 @@
 <p align="center">
-  <img src="banner.svg" alt="Alif Najmi. Business Analyst and builder in Kuala Lumpur." width="100%">
+  <img src="banner-earth.jpg" alt="Alif Najmi, 7YMERA. The glass 7 logo over Earth, Kuala Lumpur." width="100%">
 </p>
 
 <p align="center">
-  <a href="https://7ymera.github.io"><img src="https://img.shields.io/badge/PORTFOLIO-7ymera.github.io-0a2358?style=for-the-badge" alt="Portfolio"></a>
-  <a href="https://7ymera.github.io/resume.html"><img src="https://img.shields.io/badge/R%C3%89SUM%C3%89-read%20online-ffd36b?style=for-the-badge&labelColor=0a2358" alt="Resume"></a>
-  <a href="https://www.linkedin.com/in/muhammad-alif-najmi-md-hisamudin"><img src="https://img.shields.io/badge/LINKEDIN-connect-0a66c2?style=for-the-badge" alt="LinkedIn"></a>
+  <a href="https://7ymera.github.io"><img src="https://img.shields.io/badge/PORTFOLIO-7ymera.github.io-050b22?style=for-the-badge&labelColor=050b22" alt="Portfolio"></a>
+  <a href="https://7ymera.github.io/resume.html"><img src="https://img.shields.io/badge/R%C3%89SUM%C3%89-read%20online-ffd27a?style=for-the-badge&labelColor=050b22" alt="Resume"></a>
+  <a href="https://www.linkedin.com/in/muhammad-alif-najmi-md-hisamudin"><img src="https://img.shields.io/badge/LINKEDIN-connect-0a66c2?style=for-the-badge&labelColor=050b22" alt="LinkedIn"></a>
 </p>
 
 ## Signal
 
-I'm **Muhammad Alif Najmi (Alif)**, a Business Analyst at [axrail.ai](https://axrail.ai) and a Computer Science graduate of Universiti Teknologi PETRONAS, based in Kuala Lumpur. By day I turn business processes into clear requirements for data and AI solutions. After hours I build the products I specify: apps people in Malaysia actually use.
+I'm **Muhammad Alif Najmi (Alif)**, a Business Analyst at [axrail.ai](https://axrail.ai) and a Computer Science graduate of Universiti Teknologi PETRONAS, based in Kuala Lumpur. By day I turn business processes into clear requirements for data and AI solutions. After hours I build apps people in Malaysia actually use.
 
 
 ## Selected work
