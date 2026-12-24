@@ -4,7 +4,7 @@ import os, html
 GROUPS = [
     ("BUILD", ["Next.js", "React", "TypeScript", "Tailwind CSS", "FastAPI", "Python", "Three.js"]),
     ("DATA", ["SQL", "PostgreSQL", "Supabase", "Row-level security", "Power BI", "Excel"]),
-    ("ANALYSIS AND AI", ["Requirements", "Functional specs", "Process mapping", "AI use-case discovery", "LLM evaluation", "Claude", "Bedrock"]),
+    ("ANALYSIS AND AI", ["Requirements", "Functional specs", "Process mapping", "AI use-case discovery", "Claude", "Bedrock"]),
     ("PLATFORMS", ["Power Platform", "Apps Script", "AWS", "Vercel", "GitHub Actions"]),
 ]
 OUT = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "toolkit-card.svg")

@@ -30,12 +30,11 @@ I'm **Muhammad Alif Najmi (Alif)**, a Business Analyst at [axrail.ai](https://ax
 - Growing **TaskMatch** from a final year project into a product teams can adopt.
 - Taking **MyLokalEvent 2.0** from MVP towards real organisers and real payments.
 - Learning **Mandarin**, one weekly class at a time.
-- Rating and comparing LLM responses against detailed rubrics, as a freelance evaluator.
 
 ## Toolkit
 
 <p align="center">
-  <img src="toolkit-card.svg" alt="Toolkit: Next.js, React, TypeScript, Tailwind CSS, FastAPI, Python, Three.js, SQL, PostgreSQL, Supabase, Power BI, requirements, functional specs, process mapping, LLM evaluation, Power Platform, AWS, Vercel, GitHub Actions" width="100%">
+  <img src="toolkit-card.svg" alt="Toolkit: Next.js, React, TypeScript, Tailwind CSS, FastAPI, Python, Three.js, SQL, PostgreSQL, Supabase, Power BI, requirements, functional specs, process mapping, Power Platform, AWS, Vercel, GitHub Actions" width="100%">
 </p>
 
 ## Skyline log
