@@ -13,17 +13,35 @@
 I'm **Muhammad Alif Najmi (Alif)**, a Business Analyst at [axrail.ai](https://axrail.ai) and a Computer Science graduate of Universiti Teknologi PETRONAS, based in Kuala Lumpur. By day I turn business processes into clear requirements for data and AI solutions. After hours I build apps people in Malaysia actually use.
 
 
-## Selected work
+## What I care about
 
-| Project | What it does | Stack |
-|---|---|---|
-| [**SMK Subang Data Dashboard**](https://github.com/7YMERA/dashboard-smksubang-portfolio) | One live data hub used daily by about 150 teachers. Totals in public, names behind login. | Next.js, Express, Supabase |
-| [**TaskMatch**](https://github.com/7YMERA/taskmatch-v2) | Matches tasks to the right person with a fit score out of 100 that explains itself. | Next.js, FastAPI, Supabase |
-| [**MyLokalEvent 2.0**](https://github.com/7YMERA/mylokalevent-v2) | Find, post and promote local events across Malaysia, in BM and EN. | Next.js, Supabase, Stripe |
-| [**KakiLima**](https://github.com/7YMERA/kakilima) | Safer streets for everyone, in four languages and accessible first. | Next.js, Tailwind v4 |
-| [**JumaatFinder**](https://github.com/7YMERA/jumaat-finder-app) | The nearest masjid or surau for Friday prayers, and when to leave. | Python, Leaflet |
-| [**Join Atlas**](https://github.com/7YMERA/database-project-uplift) | Pick tables. It finds the join path, writes the SQL and runs it in your browser. | SQL, sql.js |
-| [**This portfolio**](https://github.com/7YMERA/7ymera.github.io) | A scroll-driven 3D flight over Kuala Lumpur. Plain JavaScript, no framework. | WebGL, Three.js |
+<p align="center">
+  <a href="https://7ymera.github.io/lab/#reactor"><img src="passions.svg" alt="A glowing blue nuclear reactor powers Kuala Lumpur, a train crosses the city, and people walk over a raised crossing on a safe street." width="100%"></a>
+</p>
+
+- **Nuclear energy.** A city's worth of power from a few rods of metal, with no carbon while it runs. [Start the toy reactor and light up KL](https://7ymera.github.io/lab/#reactor).
+- **Trains.** [KTM Selat](https://ktmselat-my.vercel.app) and [LRT Laluan Ipoh](https://lrtlaluanipoh-my.vercel.app) are two railways I drew up myself. Both are independent concepts, not official projects.
+- **Safe streets.** [KakiLima](https://kakilima-my.vercel.app/) reports broken pavements and unsafe crossings. [Jalan Kita](https://jalankita-my.vercel.app) is a dream I want to achieve: streets with room for people. Or [fix a street yourself](https://7ymera.github.io/#street).
+
+## Next stops
+
+Everything live, newest first. The same line runs on [My sites](https://7ymera.github.io/sites/).
+
+| Stop | What it does | Visit |
+|:---:|---|---|
+| **7** | **LRT Laluan Ipoh**, a light rail line for Ipoh. Independent concept. | [Live](https://lrtlaluanipoh-my.vercel.app) |
+| **6** | **KTM Selat**, a railway for the towns along the Strait of Melaka. Independent concept. | [Live](https://ktmselat-my.vercel.app) |
+| **5** | **Jalan Kita**, streets where buses, bikes and people have their own space. | [Live](https://jalankita-my.vercel.app) |
+| **4** | **Halcyon**, a 3D descent from orbit to Kuala Lumpur. | [Live](https://halcyon-xmr.vercel.app) |
+| **3** | **KakiLima**, safer streets in four languages, accessible first. | [Live](https://kakilima-my.vercel.app/) · [Code](https://github.com/7YMERA/kakilima) |
+| **2** | **MyLokalEvent**, local events across Malaysia, in BM and EN. | [Live](https://mylokalevent.vercel.app) · [Code](https://github.com/7YMERA/mylokalevent-v2) |
+| **1** | **TaskMatch**, the right person for each task, with a score that explains itself. | [Live](https://taskmatch-umber.vercel.app) · [Code](https://github.com/7YMERA/taskmatch-v2) |
+
+**Also built:** [SMK Subang Data Dashboard](https://github.com/7YMERA/dashboard-smksubang-portfolio), used daily by about 150 teachers, and [Join Atlas](https://github.com/7YMERA/database-project-uplift), which finds the join path and writes the SQL.
+
+## The website
+
+[**7ymera.github.io**](https://7ymera.github.io) is a 3D Kuala Lumpur in plain JavaScript, with no framework. [Play the games](https://7ymera.github.io/play/), [open the lab](https://7ymera.github.io/lab/), or read [how it went from one page to a city](https://7ymera.github.io/story/).
 
 ## Currently in orbit
 

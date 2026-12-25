@@ -12,3 +12,8 @@
 - Banner: `banner.svg` is plain SVG; edit the text lines.
 
 The first `skyline-card.svg` was drawn from commit history on one machine, so its numbers are approximate until the first Action run.
+
+## Passions card
+
+`passions.svg` is drawn by `python3 scripts/make_passions.py`. Edit the script, run it, commit the SVG. It has no daily job.
+The owner's interests are written down in `docs/about-alif.md` in the website repo.
