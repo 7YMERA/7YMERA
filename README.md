@@ -50,7 +50,7 @@ I'm **Alif Najmi**, a Business Analyst at [axrail.ai](https://axrail.ai) and a C
 
 - Growing **[Mind the Train](https://mindthetrain-my.vercel.app)**: KTM Selat, LRT Laluan Ipoh and the Melaka tram now share one site.
 - Working on **[KakiLima](https://kakilima-my.vercel.app)**, so a broken pavement gets reported to the right place.
-- Adding to **[7ymera.github.io](https://7ymera.github.io)**. The newest part is [a nuclear plant by the sea](https://7ymera.github.io/lab/#reactor).
+- Adding to **[7ymera.github.io](https://7ymera.github.io)**. The newest part is [a nuclear plant by the sea that you can fly to](https://7ymera.github.io/flight/#reactor).
 - Learning **Mandarin**, one weekly class at a time.
 
 ## Toolkit
