@@ -20,7 +20,7 @@ I'm **Muhammad Alif Najmi (Alif)**, a Business Analyst at [axrail.ai](https://ax
 </p>
 
 - **Nuclear energy.** A city's worth of power from a few rods of metal, with no carbon while it runs. [Start the toy reactor and light up KL](https://7ymera.github.io/lab/#reactor).
-- **Trains.** [KTM Selat](https://ktmselat-my.vercel.app) and [LRT Laluan Ipoh](https://lrtlaluanipoh-my.vercel.app) are two railways I drew up myself. Both are independent concepts, not official projects.
+- **Trains.** [Mind the Train](https://mindthetrain-my.vercel.app) holds three railways I drew up myself: [KTM Selat](https://mindthetrain-my.vercel.app/selat.html), [LRT Laluan Ipoh](https://mindthetrain-my.vercel.app/ipoh/index.html) and [a tram for Melaka](https://mindthetrain-my.vercel.app/melaka.html). All are independent concepts, not official projects.
 - **Safe streets.** [KakiLima](https://kakilima-my.vercel.app/) reports broken pavements and unsafe crossings. [Jalan Kita](https://jalankita-my.vercel.app) is a dream I want to achieve: streets with room for people. Or [fix a street yourself](https://7ymera.github.io/#street).
 
 ## Next stops
@@ -29,8 +29,7 @@ Everything live, newest first. The same line runs on [My sites](https://7ymera.g
 
 | Stop | What it does | Visit |
 |:---:|---|---|
-| **7** | **LRT Laluan Ipoh**, a light rail line for Ipoh. Independent concept. | [Live](https://lrtlaluanipoh-my.vercel.app) |
-| **6** | **KTM Selat**, a railway for the towns along the Strait of Melaka. Independent concept. | [Live](https://ktmselat-my.vercel.app) |
+| **6** | **Mind the Train**, railways Malaysia could have: a coastal line, a light rail for Ipoh and a tram for Melaka. Independent concepts. | [Live](https://mindthetrain-my.vercel.app) |
 | **5** | **Jalan Kita**, streets where buses, bikes and people have their own space. | [Live](https://jalankita-my.vercel.app) |
 | **4** | **Halcyon**, a 3D descent from orbit to Kuala Lumpur. | [Live](https://halcyon-xmr.vercel.app) |
 | **3** | **KakiLima**, safer streets in four languages, accessible first. | [Live](https://kakilima-my.vercel.app/) · [Code](https://github.com/7YMERA/kakilima) |
