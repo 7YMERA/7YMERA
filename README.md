@@ -24,7 +24,7 @@ A 3D Kuala Lumpur you fly through, with [games](https://7ymera.github.io/play/),
 
 <a href="https://kakilima-my.vercel.app"><img src="videos/kakilima.gif" alt="People, one in a wheelchair, cross a road on a raised crossing and carry on along a level pavement" width="100%"></a>
 
-Cross safely, and don't count on luck. My plan for safer Malaysian streets. Scroll to cross the road.
+My ideas for safer streets in Malaysia, with Jalan Kita, the plan to get there by 2036. Scroll to cross the road.
 
 ### [Mind the Train](https://mindthetrain-my.vercel.app)
 
@@ -50,11 +50,10 @@ Railways I drew up myself: [KTM Selat](https://mindthetrain-my.vercel.app/selat.
 
 <a href="https://7ymera.github.io/#street"><img src="videos/street.gif" alt="A street of shophouses gains a wider pavement, a raised crossing, trees, a bus lane, a bike lane and a train, and more people come out to walk" width="100%"></a>
 
-Pavements, crossings, shade and buses. [Fix this street yourself](https://7ymera.github.io/#street), or see [Jalan Kita](https://jalankita-my.vercel.app), a dream I want to achieve: streets with room for people.
+Pavements, crossings, shade and buses. [Fix this street yourself](https://7ymera.github.io/#street), or read [Jalan Kita](https://kakilima-my.vercel.app/jalan-kita), the plan to get there by 2036.
 
 ## Side projects
 
-- [Jalan Kita](https://jalankita-my.vercel.app): streets where buses, bikes and people have their own space.
 - [Halcyon](https://halcyon-xmr.vercel.app): a 3D descent from orbit to Kuala Lumpur.
 - [MyLokalEvent](https://mylokalevent.vercel.app): local events across Malaysia, in BM and EN. [Code](https://github.com/7YMERA/mylokalevent-v2)
 - [TaskMatch](https://taskmatch-umber.vercel.app): the right person for each task, with a score that explains itself. [Code](https://github.com/7YMERA/taskmatch-v2)
