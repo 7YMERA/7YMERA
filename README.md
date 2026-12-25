@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="banner-rail.jpg" alt="Alif Najmi, behind the Kuala Lumpur skyline. A railway curves down between the Petronas Twin Towers with a train on it, golden hour on the left and night on the right." width="100%">
+  <img src="banner-curve.jpg" alt="Alif Najmi, behind the Kuala Lumpur skyline. A curved line of light between the Petronas Twin Towers splits the city into golden hour on the left and night on the right." width="100%">
 </p>
 
 <p align="center">
