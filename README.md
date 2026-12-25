@@ -10,7 +10,7 @@
 
 ## About me
 
-I'm **Alif Najmi**, a Business Analyst at [axrail.ai](https://axrail.ai) and a Computer Science graduate of Universiti Teknologi PETRONAS, based in Kuala Lumpur. By day I turn business processes into clear requirements for data and AI solutions. After hours I build apps people in Malaysia actually use.
+I'm **Alif Najmi**, a Business Analyst at [axrail.ai](https://axrail.ai) and a Computer Science graduate of Universiti Teknologi PETRONAS, based in Kuala Lumpur. By day I turn business processes into clear requirements for data and AI solutions. After hours I build informative apps and cool websites cus im bored and i have too much ideas lol.
 
 ## My websites
 
