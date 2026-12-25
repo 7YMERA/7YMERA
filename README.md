@@ -23,7 +23,7 @@ I'm **Muhammad Alif Najmi (Alif)**, a Business Analyst at [axrail.ai](https://ax
 <tr>
 <td valign="top"><b><a href="https://7ymera.github.io">7ymera.github.io</a></b><br>A 3D Kuala Lumpur you fly through, with <a href="https://7ymera.github.io/play/">games</a>, a <a href="https://7ymera.github.io/lab/">lab</a> and <a href="https://7ymera.github.io/story/">the story of how it was made</a>.</td>
 <td valign="top"><b><a href="https://kakilima-my.vercel.app">KakiLima</a></b><br>Report broken pavements and unsafe crossings to the right place, in four languages.</td>
-<td valign="top"><b><a href="https://mindthetrain-my.vercel.app">Mind the Train</a></b><br>Railways Malaysia could have: a coastal line, a light rail for Ipoh and a tram for Melaka. Independent concepts, not official projects.</td>
+<td valign="top"><b><a href="https://mindthetrain-my.vercel.app">Mind the Train</a></b><br>Three railways Malaysia could have, in 3D. Independent concepts, not official projects.</td>
 </tr>
 </table>
 
