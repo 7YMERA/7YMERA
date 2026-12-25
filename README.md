@@ -22,7 +22,7 @@ I'm **Alif Najmi**, a Business Analyst at [axrail.ai](https://axrail.ai) and a C
 </tr>
 <tr>
 <td valign="top"><b><a href="https://7ymera.github.io">7ymera.github.io</a></b><br>A 3D Kuala Lumpur you fly through, with <a href="https://7ymera.github.io/play/">games</a>, a <a href="https://7ymera.github.io/lab/">lab</a> and <a href="https://7ymera.github.io/story/">the story of how it was made</a>.</td>
-<td valign="top"><b><a href="https://kakilima-my.vercel.app">KakiLima</a></b><br>Report broken pavements and unsafe crossings to the right place, in four languages.</td>
+<td valign="top"><b><a href="https://kakilima-my.vercel.app">KakiLima</a></b><br>My ideas for safer streets in Malaysia, with Jalan Kita, the plan to get there by 2036.</td>
 <td valign="top"><b><a href="https://mindthetrain-my.vercel.app">Mind the Train</a></b><br>Three railways Malaysia could have, in 3D. Independent concepts, not official projects.</td>
 </tr>
 </table>
@@ -35,11 +35,10 @@ I'm **Alif Najmi**, a Business Analyst at [axrail.ai](https://axrail.ai) and a C
 
 - **Nuclear energy.** A city's worth of power from a few rods of metal, with no carbon while it runs. [Start the toy reactor and light up KL](https://7ymera.github.io/lab/#reactor).
 - **Trains.** [Mind the Train](https://mindthetrain-my.vercel.app) holds three railways I drew up myself: [KTM Selat](https://mindthetrain-my.vercel.app/selat.html), [LRT Laluan Ipoh](https://mindthetrain-my.vercel.app/ipoh/index.html) and [a tram for Melaka](https://mindthetrain-my.vercel.app/melaka.html). All are independent concepts, not official projects.
-- **Safe streets.** [KakiLima](https://kakilima-my.vercel.app/) reports broken pavements and unsafe crossings. [Jalan Kita](https://jalankita-my.vercel.app) is a dream I want to achieve: streets with room for people. Or [fix a street yourself](https://7ymera.github.io/#street).
+- **Safe streets.** [KakiLima](https://kakilima-my.vercel.app) has my ideas for safer streets, with [Jalan Kita](https://kakilima-my.vercel.app/jalan-kita), the plan to get there by 2036. Or [fix a street yourself](https://7ymera.github.io/#street).
 
 ## Side projects
 
-- [Jalan Kita](https://jalankita-my.vercel.app): streets where buses, bikes and people have their own space.
 - [Halcyon](https://halcyon-xmr.vercel.app): a 3D descent from orbit to Kuala Lumpur.
 - [MyLokalEvent](https://mylokalevent.vercel.app): local events across Malaysia, in BM and EN. [Code](https://github.com/7YMERA/mylokalevent-v2)
 - [TaskMatch](https://taskmatch-umber.vercel.app): the right person for each task, with a score that explains itself. [Code](https://github.com/7YMERA/taskmatch-v2)
@@ -49,7 +48,7 @@ I'm **Alif Najmi**, a Business Analyst at [axrail.ai](https://axrail.ai) and a C
 ## Right now
 
 - Growing **[Mind the Train](https://mindthetrain-my.vercel.app)**: KTM Selat, LRT Laluan Ipoh and the Melaka tram now share one site.
-- Working on **[KakiLima](https://kakilima-my.vercel.app)**, so a broken pavement gets reported to the right place.
+- Working on **[KakiLima](https://kakilima-my.vercel.app)**, my ideas for safer streets.
 - Adding to **[7ymera.github.io](https://7ymera.github.io)**. The newest part is [a nuclear plant by the sea that you can fly to](https://7ymera.github.io/flight/#reactor).
 - Learning **Mandarin**, one weekly class at a time.
 
