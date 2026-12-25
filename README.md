@@ -17,7 +17,7 @@ I'm **Alif Najmi**, a Business Analyst at [axrail.ai](https://axrail.ai) and a C
 <table>
 <tr>
 <td width="33%" valign="top"><a href="https://7ymera.github.io"><img src="sites/7ymera.jpg" alt="The 7ymera.github.io front page: a glass 7 over Earth" width="100%"></a></td>
-<td width="33%" valign="top"><a href="https://kakilima-my.vercel.app"><img src="sites/kakilima.jpg" alt="The KakiLima front page: Streets that are safe to walk. Trains worth waiting for." width="100%"></a></td>
+<td width="33%" valign="top"><a href="https://kakilima-my.vercel.app"><img src="sites/kakilima-2.jpg" alt="The KakiLima front page: cross safely, and don't count on luck." width="100%"></a></td>
 <td width="33%" valign="top"><a href="https://mindthetrain-my.vercel.app"><img src="sites/mindthetrain.jpg" alt="The Mind the Train front page: a train arriving at a platform by the sea" width="100%"></a></td>
 </tr>
 <tr>
