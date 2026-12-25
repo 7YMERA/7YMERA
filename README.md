@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="banner-earth.jpg" alt="Alif Najmi, 7YMERA. The glass 7 logo over Earth, Kuala Lumpur." width="100%">
+  <img src="banner-kl.jpg" alt="Alif Najmi, in gold letters behind the Kuala Lumpur skyline at night: KL Tower, the Petronas Twin Towers with Merdeka 118 between them, and The Exchange 106." width="100%">
 </p>
 
 <p align="center">
@@ -8,7 +8,7 @@
   <a href="https://www.linkedin.com/in/muhammad-alif-najmi-md-hisamudin"><img src="https://img.shields.io/badge/LINKEDIN-connect-0a66c2?style=for-the-badge&labelColor=050b22" alt="LinkedIn"></a>
 </p>
 
-## Signal
+## About me
 
 I'm **Muhammad Alif Najmi (Alif)**, a Business Analyst at [axrail.ai](https://axrail.ai) and a Computer Science graduate of Universiti Teknologi PETRONAS, based in Kuala Lumpur. By day I turn business processes into clear requirements for data and AI solutions. After hours I build apps people in Malaysia actually use.
 
