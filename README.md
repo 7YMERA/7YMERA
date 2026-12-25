@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="banner-kl.jpg" alt="Alif Najmi, in gold letters behind the Kuala Lumpur skyline at night: KL Tower, the Petronas Twin Towers with Merdeka 118 between them, and The Exchange 106." width="100%">
+  <img src="banner-day-night.jpg" alt="Alif Najmi, behind the Kuala Lumpur skyline. A slash through the Petronas Twin Towers splits the city into golden hour on the left and night on the right." width="100%">
 </p>
 
 <p align="center">
