@@ -12,6 +12,20 @@
 
 I'm **Muhammad Alif Najmi (Alif)**, a Business Analyst at [axrail.ai](https://axrail.ai) and a Computer Science graduate of Universiti Teknologi PETRONAS, based in Kuala Lumpur. By day I turn business processes into clear requirements for data and AI solutions. After hours I build apps people in Malaysia actually use.
 
+## My websites
+
+<table>
+<tr>
+<td width="33%" valign="top"><a href="https://7ymera.github.io"><img src="sites/7ymera.jpg" alt="The 7ymera.github.io front page: a glass 7 over Earth" width="100%"></a></td>
+<td width="33%" valign="top"><a href="https://kakilima-my.vercel.app"><img src="sites/kakilima.jpg" alt="The KakiLima front page: Streets that are safe to walk. Trains worth waiting for." width="100%"></a></td>
+<td width="33%" valign="top"><a href="https://mindthetrain-my.vercel.app"><img src="sites/mindthetrain.jpg" alt="The Mind the Train front page: a train arriving at a platform by the sea" width="100%"></a></td>
+</tr>
+<tr>
+<td valign="top"><b><a href="https://7ymera.github.io">7ymera.github.io</a></b><br>A 3D Kuala Lumpur you fly through, with <a href="https://7ymera.github.io/play/">games</a>, a <a href="https://7ymera.github.io/lab/">lab</a> and <a href="https://7ymera.github.io/story/">the story of how it was made</a>.</td>
+<td valign="top"><b><a href="https://kakilima-my.vercel.app">KakiLima</a></b><br>Report broken pavements and unsafe crossings to the right place, in four languages.</td>
+<td valign="top"><b><a href="https://mindthetrain-my.vercel.app">Mind the Train</a></b><br>Railways Malaysia could have: a coastal line, a light rail for Ipoh and a tram for Melaka. Independent concepts, not official projects.</td>
+</tr>
+</table>
 
 ## What I care about
 
@@ -23,24 +37,14 @@ I'm **Muhammad Alif Najmi (Alif)**, a Business Analyst at [axrail.ai](https://ax
 - **Trains.** [Mind the Train](https://mindthetrain-my.vercel.app) holds three railways I drew up myself: [KTM Selat](https://mindthetrain-my.vercel.app/selat.html), [LRT Laluan Ipoh](https://mindthetrain-my.vercel.app/ipoh/index.html) and [a tram for Melaka](https://mindthetrain-my.vercel.app/melaka.html). All are independent concepts, not official projects.
 - **Safe streets.** [KakiLima](https://kakilima-my.vercel.app/) reports broken pavements and unsafe crossings. [Jalan Kita](https://jalankita-my.vercel.app) is a dream I want to achieve: streets with room for people. Or [fix a street yourself](https://7ymera.github.io/#street).
 
-## Next stops
+## Side projects
 
-Everything live, newest first. The same line runs on [My sites](https://7ymera.github.io/sites/).
-
-| Stop | What it does | Visit |
-|:---:|---|---|
-| **6** | **Mind the Train**, railways Malaysia could have: a coastal line, a light rail for Ipoh and a tram for Melaka. Independent concepts. | [Live](https://mindthetrain-my.vercel.app) |
-| **5** | **Jalan Kita**, streets where buses, bikes and people have their own space. | [Live](https://jalankita-my.vercel.app) |
-| **4** | **Halcyon**, a 3D descent from orbit to Kuala Lumpur. | [Live](https://halcyon-xmr.vercel.app) |
-| **3** | **KakiLima**, safer streets in four languages, accessible first. | [Live](https://kakilima-my.vercel.app/) · [Code](https://github.com/7YMERA/kakilima) |
-| **2** | **MyLokalEvent**, local events across Malaysia, in BM and EN. | [Live](https://mylokalevent.vercel.app) · [Code](https://github.com/7YMERA/mylokalevent-v2) |
-| **1** | **TaskMatch**, the right person for each task, with a score that explains itself. | [Live](https://taskmatch-umber.vercel.app) · [Code](https://github.com/7YMERA/taskmatch-v2) |
-
-**Also built:** [SMK Subang Data Dashboard](https://github.com/7YMERA/dashboard-smksubang-portfolio), used daily by about 150 teachers, and [Join Atlas](https://github.com/7YMERA/database-project-uplift), which finds the join path and writes the SQL.
-
-## The website
-
-[**7ymera.github.io**](https://7ymera.github.io) is a 3D Kuala Lumpur in plain JavaScript, with no framework. [Play the games](https://7ymera.github.io/play/), [open the lab](https://7ymera.github.io/lab/), or read [how it went from one page to a city](https://7ymera.github.io/story/).
+- [Jalan Kita](https://jalankita-my.vercel.app): streets where buses, bikes and people have their own space.
+- [Halcyon](https://halcyon-xmr.vercel.app): a 3D descent from orbit to Kuala Lumpur.
+- [MyLokalEvent](https://mylokalevent.vercel.app): local events across Malaysia, in BM and EN. [Code](https://github.com/7YMERA/mylokalevent-v2)
+- [TaskMatch](https://taskmatch-umber.vercel.app): the right person for each task, with a score that explains itself. [Code](https://github.com/7YMERA/taskmatch-v2)
+- [SMK Subang Data Dashboard](https://github.com/7YMERA/dashboard-smksubang-portfolio): used daily by about 150 teachers.
+- [Join Atlas](https://github.com/7YMERA/database-project-uplift): finds the join path and writes the SQL.
 
 ## Currently in orbit
 
