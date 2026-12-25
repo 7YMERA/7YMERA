@@ -46,10 +46,11 @@ I'm **Alif Najmi**, a Business Analyst at [axrail.ai](https://axrail.ai) and a C
 - [SMK Subang Data Dashboard](https://github.com/7YMERA/dashboard-smksubang-portfolio): used daily by about 150 teachers.
 - [Join Atlas](https://github.com/7YMERA/database-project-uplift): finds the join path and writes the SQL.
 
-## Currently in orbit
+## Right now
 
-- Growing **TaskMatch** from a final year project into a product teams can adopt.
-- Taking **MyLokalEvent 2.0** from MVP towards real organisers and real payments.
+- Growing **[Mind the Train](https://mindthetrain-my.vercel.app)**: KTM Selat, LRT Laluan Ipoh and the Melaka tram now share one site.
+- Working on **[KakiLima](https://kakilima-my.vercel.app)**, so a broken pavement gets reported to the right place.
+- Adding to **[7ymera.github.io](https://7ymera.github.io)**. The newest part is [a nuclear plant by the sea](https://7ymera.github.io/lab/#reactor).
 - Learning **Mandarin**, one weekly class at a time.
 
 ## Toolkit
