@@ -14,28 +14,43 @@ I'm **Alif Najmi**, a Business Analyst at [axrail.ai](https://axrail.ai) and a C
 
 ## My websites
 
-<table>
-<tr>
-<td width="33%" valign="top"><a href="https://7ymera.github.io"><img src="sites/7ymera.jpg" alt="The 7ymera.github.io front page: a glass 7 over Earth" width="100%"></a></td>
-<td width="33%" valign="top"><a href="https://kakilima-my.vercel.app"><img src="sites/kakilima.jpg" alt="The KakiLima front page: Streets that are safe to walk. Trains worth waiting for." width="100%"></a></td>
-<td width="33%" valign="top"><a href="https://mindthetrain-my.vercel.app"><img src="sites/mindthetrain.jpg" alt="The Mind the Train front page: a train arriving at a platform by the sea" width="100%"></a></td>
-</tr>
-<tr>
-<td valign="top"><b><a href="https://7ymera.github.io">7ymera.github.io</a></b><br>A 3D Kuala Lumpur you fly through, with <a href="https://7ymera.github.io/play/">games</a>, a <a href="https://7ymera.github.io/lab/">lab</a> and <a href="https://7ymera.github.io/story/">the story of how it was made</a>.</td>
-<td valign="top"><b><a href="https://kakilima-my.vercel.app">KakiLima</a></b><br>Report broken pavements and unsafe crossings to the right place, in four languages.</td>
-<td valign="top"><b><a href="https://mindthetrain-my.vercel.app">Mind the Train</a></b><br>Three railways Malaysia could have, in 3D. Independent concepts, not official projects.</td>
-</tr>
-</table>
+### [7ymera.github.io](https://7ymera.github.io)
+
+<a href="https://7ymera.github.io"><img src="videos/kuala-lumpur.gif" alt="Flying round the Petronas Twin Towers at golden hour, past a nuclear plant by the sea, then over Kuala Lumpur at night" width="100%"></a>
+
+A 3D Kuala Lumpur you fly through, with [games](https://7ymera.github.io/play/), a [lab](https://7ymera.github.io/lab/) and [the story of how it was made](https://7ymera.github.io/story/).
+
+### [KakiLima](https://kakilima-my.vercel.app)
+
+<a href="https://kakilima-my.vercel.app"><img src="videos/kakilima.gif" alt="People, one in a wheelchair, cross a road on a raised crossing and carry on along a level pavement" width="100%"></a>
+
+Cross safely, and don't count on luck. My plan for safer Malaysian streets. Scroll to cross the road.
+
+### [Mind the Train](https://mindthetrain-my.vercel.app)
+
+<a href="https://mindthetrain-my.vercel.app"><img src="videos/mind-the-train.gif" alt="A long train pulls into a platform, with one carriage for each of four imagined railway lines" width="100%"></a>
+
+Four railways Malaysia could have, with stations in 3D. Independent concepts, not official projects.
 
 ## What I care about
 
-<p align="center">
-  <a href="https://7ymera.github.io/lab/#reactor"><img src="passions.svg" alt="A glowing blue nuclear reactor powers Kuala Lumpur, a train crosses the city, and people walk over a raised crossing on a safe street." width="100%"></a>
-</p>
+### Nuclear energy
 
-- **Nuclear energy.** A city's worth of power from a few rods of metal, with no carbon while it runs. [Start the toy reactor and light up KL](https://7ymera.github.io/lab/#reactor).
-- **Trains.** [Mind the Train](https://mindthetrain-my.vercel.app) holds three railways I drew up myself: [KTM Selat](https://mindthetrain-my.vercel.app/selat.html), [LRT Laluan Ipoh](https://mindthetrain-my.vercel.app/ipoh/index.html) and [a tram for Melaka](https://mindthetrain-my.vercel.app/melaka.html). All are independent concepts, not official projects.
-- **Safe streets.** [KakiLima](https://kakilima-my.vercel.app/) reports broken pavements and unsafe crossings. [Jalan Kita](https://jalankita-my.vercel.app) is a dream I want to achieve: streets with room for people. Or [fix a street yourself](https://7ymera.github.io/#street).
+<a href="https://7ymera.github.io/lab/#reactor"><img src="videos/reactor.gif" alt="A reactor core glows blue, steam rises from the cooling tower and Kuala Lumpur lights up" width="100%"></a>
+
+A city's worth of power from a few rods of metal, with no carbon while it runs. [Start the toy reactor and light up KL](https://7ymera.github.io/lab/#reactor).
+
+### Trains
+
+<a href="https://mindthetrain-my.vercel.app/melaka.html"><img src="videos/melaka-tram.gif" alt="A green tram with Nyonya tile patterns rides from Ayer Keroh to the old town of Melaka" width="100%"></a>
+
+Railways I drew up myself: [KTM Selat](https://mindthetrain-my.vercel.app/selat.html), [LRT Laluan Ipoh](https://mindthetrain-my.vercel.app/ipoh/index.html), [a tram for Melaka](https://mindthetrain-my.vercel.app/melaka.html) and [LRT Elmina](https://mindthetrain-my.vercel.app/elmina.html). All are independent concepts, not official projects.
+
+### Safe streets
+
+<a href="https://7ymera.github.io/#street"><img src="videos/street.gif" alt="A street of shophouses gains a wider pavement, a raised crossing, trees, a bus lane, a bike lane and a train, and more people come out to walk" width="100%"></a>
+
+Pavements, crossings, shade and buses. [Fix this street yourself](https://7ymera.github.io/#street), or see [Jalan Kita](https://jalankita-my.vercel.app), a dream I want to achieve: streets with room for people.
 
 ## Side projects
 
@@ -48,8 +63,8 @@ I'm **Alif Najmi**, a Business Analyst at [axrail.ai](https://axrail.ai) and a C
 
 ## Right now
 
-- Growing **[Mind the Train](https://mindthetrain-my.vercel.app)**: KTM Selat, LRT Laluan Ipoh and the Melaka tram now share one site.
-- Working on **[KakiLima](https://kakilima-my.vercel.app)**, so a broken pavement gets reported to the right place.
+- Growing **[Mind the Train](https://mindthetrain-my.vercel.app)**: four imagined lines now share one site, and LRT Elmina is the newest.
+- Working on **[KakiLima](https://kakilima-my.vercel.app)**, my plan for streets you can cross without luck.
 - Adding to **[7ymera.github.io](https://7ymera.github.io)**. The newest part is [a nuclear plant by the sea that you can fly to](https://7ymera.github.io/flight/#reactor).
 - Learning **Mandarin**, one weekly class at a time.
 
