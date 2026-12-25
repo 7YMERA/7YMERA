@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="banner-bolt.jpg" alt="Alif Najmi, behind the Kuala Lumpur skyline. A lightning bolt between the Petronas Twin Towers splits the city into golden hour on the left and night on the right." width="100%">
+  <img src="banner-bolt.jpg" alt="Alif Najmi, behind the Kuala Lumpur skyline. A lightning bolt between the Petronas Twin Towers splits the city into golden hour on the left and night on the right, with 7YMERA below." width="100%">
 </p>
 
 <p align="center">
