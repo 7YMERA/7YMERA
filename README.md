@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="banner-bolt.jpg" alt="Alif Najmi, behind the Kuala Lumpur skyline. A lightning bolt between the Petronas Twin Towers splits the city into golden hour on the left and night on the right, with 7YMERA below." width="100%">
+  <img src="banner-bolt.jpg" alt="Alif Najmi, behind the Kuala Lumpur skyline. A lightning bolt between the Petronas Twin Towers splits the city into golden hour on the left and night on the right." width="100%">
 </p>
 
 <p align="center">
@@ -10,7 +10,7 @@
 
 ## About me
 
-I'm **Muhammad Alif Najmi (Alif)**, a Business Analyst at [axrail.ai](https://axrail.ai) and a Computer Science graduate of Universiti Teknologi PETRONAS, based in Kuala Lumpur. By day I turn business processes into clear requirements for data and AI solutions. After hours I build apps people in Malaysia actually use.
+I'm **Alif Najmi**, a Business Analyst at [axrail.ai](https://axrail.ai) and a Computer Science graduate of Universiti Teknologi PETRONAS, based in Kuala Lumpur. By day I turn business processes into clear requirements for data and AI solutions. After hours I build apps people in Malaysia actually use.
 
 ## My websites
 
