@@ -18,7 +18,7 @@ I'm **Alif Najmi**, a Business Analyst at [axrail.ai](https://axrail.ai) and a C
 
 <a href="https://7ymera.github.io"><img src="videos/city.webp" alt="A slow flight past two steaming cooling towers by the sea at golden hour, then over Kuala Lumpur as night falls and the lights come on" width="100%"></a>
 
-A 3D Kuala Lumpur you fly through, with [games](https://7ymera.github.io/play/), a [lab](https://7ymera.github.io/lab/), [buildings I love](https://7ymera.github.io/buildings/) and [the story of how it was made](https://7ymera.github.io/story/). One of the arcade machines is broken. Knock on it three times.
+A 3D Kuala Lumpur you fly through, with [games](https://7ymera.github.io/play/), a [lab](https://7ymera.github.io/lab/), [buildings I love](https://7ymera.github.io/buildings/) and [the story of how it was made](https://7ymera.github.io/story/). One of the arcade machines is broken. Knock on it three times. Or [watch the 42-second trailer](https://7ymera.github.io/trailer/).
 
 ### [KakiLima](https://kakilima-my.vercel.app)
 
@@ -28,7 +28,7 @@ My ideas for safer streets in Malaysia, with Jalan Kita, the plan to get there b
 
 ### [Mind the Train](https://mindthetrain-my.vercel.app)
 
-<a href="https://mindthetrain-my.vercel.app"><img src="https://raw.githubusercontent.com/7YMERA/mindthetrain-my/main/docs/gif/sky-ride.gif" alt="The words Mind the Train in the sky. A yellow train flies past floating stations, from dawn to night" width="100%"></a>
+<a href="https://mindthetrain-my.vercel.app"><img src="https://raw.githubusercontent.com/7YMERA/mindthetrain-my/main/docs/clips/sky-ride.webp" alt="The words Mind the Train in the sky. A yellow train flies through the clouds, past Port Dickson and Ipoh stations" width="100%"></a>
 
 Six railways Malaysia could have, with stations in 3D. Independent concepts, not official projects.
 
@@ -42,7 +42,7 @@ A city's worth of power from a few rods of metal, with no carbon while it runs. 
 
 ### Trains
 
-<a href="https://mindthetrain-my.vercel.app/melaka.html"><img src="https://raw.githubusercontent.com/7YMERA/mindthetrain-my/main/docs/gif/melaka.gif" alt="A green tram with Nyonya tile patterns rides from Ayer Keroh to the old town of Melaka" width="100%"></a>
+<a href="https://mindthetrain-my.vercel.app/melaka.html"><img src="https://raw.githubusercontent.com/7YMERA/mindthetrain-my/main/docs/clips/melaka.webp" alt="A flight over Melaka along the tram line, down to the red square in the old town" width="100%"></a>
 
 Railways I drew up myself: [KTM Selat and KBK](https://mindthetrain-my.vercel.app/ktmkbk), [LRT Laluan Ipoh](https://mindthetrain-my.vercel.app/ipoh/index.html), [a tram for Melaka](https://mindthetrain-my.vercel.app/melaka.html), [LRT Elmina](https://mindthetrain-my.vercel.app/elmina) and [Putrajaya Monorail](https://mindthetrain-my.vercel.app/putrajaya). All are independent concepts, not official projects.
 
