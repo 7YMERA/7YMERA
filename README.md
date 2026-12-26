@@ -16,9 +16,9 @@ I'm **Alif Najmi**, a Business Analyst at [axrail.ai](https://axrail.ai) and a C
 
 ### [7ymera.github.io](https://7ymera.github.io)
 
-<a href="https://7ymera.github.io"><img src="videos/kuala-lumpur.gif" alt="Flying round the Petronas Twin Towers at golden hour, past a nuclear plant by the sea, then over Kuala Lumpur at night" width="100%"></a>
+<a href="https://7ymera.github.io"><img src="videos/city.webp" alt="A slow flight past two steaming cooling towers by the sea at golden hour, then over Kuala Lumpur as night falls and the lights come on" width="100%"></a>
 
-A 3D Kuala Lumpur you fly through, with [games](https://7ymera.github.io/play/), a [lab](https://7ymera.github.io/lab/) and [the story of how it was made](https://7ymera.github.io/story/).
+A 3D Kuala Lumpur you fly through, with [games](https://7ymera.github.io/play/), a [lab](https://7ymera.github.io/lab/), [buildings I love](https://7ymera.github.io/buildings/) and [the story of how it was made](https://7ymera.github.io/story/). One of the arcade machines is broken. Knock on it three times.
 
 ### [KakiLima](https://kakilima-my.vercel.app)
 
@@ -36,9 +36,9 @@ Six railways Malaysia could have, with stations in 3D. Independent concepts, not
 
 ### Nuclear energy
 
-<a href="https://7ymera.github.io/lab/#reactor"><img src="videos/reactor.gif" alt="A reactor core glows blue, steam rises from the cooling tower and Kuala Lumpur lights up" width="100%"></a>
+<a href="https://7ymera.github.io/lab/"><img src="videos/malaysia.webp" alt="A satellite over Malaysia at night. The country starts dark, then its towns light up one by one" width="100%"></a>
 
-A city's worth of power from a few rods of metal, with no carbon while it runs. [Start the toy reactor and light up KL](https://7ymera.github.io/lab/#reactor).
+A city's worth of power from a few rods of metal, with no carbon while it runs. [Pull the control rods and light up Malaysia](https://7ymera.github.io/lab/).
 
 ### Trains
 
@@ -64,7 +64,7 @@ Pavements, crossings, shade and buses. [Drive my bus](https://kakilima-my.vercel
 
 - Growing **[Mind the Train](https://mindthetrain-my.vercel.app)**: six imagined lines now share one site.
 - Working on **[KakiLima](https://kakilima-my.vercel.app)**, my ideas for safer streets.
-- Adding to **[7ymera.github.io](https://7ymera.github.io)**. The newest part is [a nuclear plant by the sea that you can fly to](https://7ymera.github.io/flight/#reactor).
+- Adding to **[7ymera.github.io](https://7ymera.github.io)**. The newest parts are a lab where you light up Malaysia from space, and a night train hidden in the arcade.
 - Learning **Mandarin**, one weekly class at a time.
 
 ## Toolkit
