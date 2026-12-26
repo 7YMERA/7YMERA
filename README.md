@@ -22,7 +22,7 @@ A 3D Kuala Lumpur you fly through, with [games](https://7ymera.github.io/play/),
 
 ### [KakiLima](https://kakilima-my.vercel.app)
 
-<a href="https://kakilima-my.vercel.app"><img src="https://raw.githubusercontent.com/7YMERA/kakilima-my/main/docs/gifs/ride.gif" alt="A row of shophouses spells KakiLima above a traffic jam, then a bus with its own lane rides on to Kuala Lumpur" width="100%"></a>
+<a href="https://kakilima-my.vercel.app"><img src="https://raw.githubusercontent.com/7YMERA/kakilima-my/main/docs/gifs/ride.gif" alt="Shophouses spelling KakiLima turn from grey to bright as a bus pulls a yellow line past them, then the view moves to a home street and a hypermarket car park that turns into a garden with cafés" width="100%"></a>
 
 My ideas for safer streets in Malaysia, with Jalan Kita, the plan to get there by 2036.
 
@@ -48,7 +48,7 @@ Railways I drew up myself: [KTM Selat and KBK](https://mindthetrain-my.vercel.ap
 
 ### Safe streets
 
-<a href="https://kakilima-my.vercel.app/3d/drive"><img src="https://raw.githubusercontent.com/7YMERA/kakilima-my/main/docs/gifs/drive.gif" alt="A bus creeps along behind cars, then a blue bus lane opens up and it drives off towards Kuala Lumpur" width="100%"></a>
+<a href="https://kakilima-my.vercel.app/3d/drive"><img src="https://raw.githubusercontent.com/7YMERA/kakilima-my/main/docs/gifs/drive.gif" alt="A bus picks people up in a jammed neighbourhood street, drives through town in its own blue lane, then heads into Kuala Lumpur from the driver's seat" width="100%"></a>
 
 Pavements, crossings, shade and buses. [Drive my bus](https://kakilima-my.vercel.app/3d/drive), [fix this street yourself](https://7ymera.github.io/#street), or read [Jalan Kita](https://kakilima-my.vercel.app/jalan-kita), the plan to get there by 2036.
 
