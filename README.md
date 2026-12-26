@@ -22,15 +22,15 @@ A 3D Kuala Lumpur you fly through, with [games](https://7ymera.github.io/play/),
 
 ### [KakiLima](https://kakilima-my.vercel.app)
 
-<a href="https://kakilima-my.vercel.app"><img src="videos/kakilima.gif" alt="People, one in a wheelchair, cross a road on a raised crossing and carry on along a level pavement" width="100%"></a>
+<a href="https://kakilima-my.vercel.app"><img src="https://raw.githubusercontent.com/7YMERA/kakilima-my/main/docs/gifs/ride.gif" alt="A row of shophouses spells KakiLima above a traffic jam, then a bus with its own lane rides on to Kuala Lumpur" width="100%"></a>
 
-My ideas for safer streets in Malaysia, with Jalan Kita, the plan to get there by 2036. Scroll to cross the road.
+My ideas for safer streets in Malaysia, with Jalan Kita, the plan to get there by 2036.
 
 ### [Mind the Train](https://mindthetrain-my.vercel.app)
 
-<a href="https://mindthetrain-my.vercel.app"><img src="videos/mind-the-train.gif" alt="A long train pulls into a platform, with one carriage for each of four imagined railway lines" width="100%"></a>
+<a href="https://mindthetrain-my.vercel.app"><img src="https://raw.githubusercontent.com/7YMERA/mindthetrain-my/main/docs/gif/sky-ride.gif" alt="The words Mind the Train in the sky. A yellow train flies past floating stations, from dawn to night" width="100%"></a>
 
-Four railways Malaysia could have, with stations in 3D. Independent concepts, not official projects.
+Six railways Malaysia could have, with stations in 3D. Independent concepts, not official projects.
 
 ## What I care about
 
@@ -42,15 +42,15 @@ A city's worth of power from a few rods of metal, with no carbon while it runs. 
 
 ### Trains
 
-<a href="https://mindthetrain-my.vercel.app/melaka.html"><img src="videos/melaka-tram.gif" alt="A green tram with Nyonya tile patterns rides from Ayer Keroh to the old town of Melaka" width="100%"></a>
+<a href="https://mindthetrain-my.vercel.app/melaka.html"><img src="https://raw.githubusercontent.com/7YMERA/mindthetrain-my/main/docs/gif/melaka.gif" alt="A green tram with Nyonya tile patterns rides from Ayer Keroh to the old town of Melaka" width="100%"></a>
 
-Railways I drew up myself: [KTM Selat](https://mindthetrain-my.vercel.app/selat.html), [LRT Laluan Ipoh](https://mindthetrain-my.vercel.app/ipoh/index.html), [a tram for Melaka](https://mindthetrain-my.vercel.app/melaka.html) and [LRT Elmina](https://mindthetrain-my.vercel.app/elmina.html). All are independent concepts, not official projects.
+Railways I drew up myself: [KTM Selat and KBK](https://mindthetrain-my.vercel.app/ktmkbk), [LRT Laluan Ipoh](https://mindthetrain-my.vercel.app/ipoh/index.html), [a tram for Melaka](https://mindthetrain-my.vercel.app/melaka.html), [LRT Elmina](https://mindthetrain-my.vercel.app/elmina) and [Putrajaya Monorail](https://mindthetrain-my.vercel.app/putrajaya). All are independent concepts, not official projects.
 
 ### Safe streets
 
-<a href="https://7ymera.github.io/#street"><img src="videos/street.gif" alt="A street of shophouses gains a wider pavement, a raised crossing, trees, a bus lane, a bike lane and a train, and more people come out to walk" width="100%"></a>
+<a href="https://kakilima-my.vercel.app/3d/drive"><img src="https://raw.githubusercontent.com/7YMERA/kakilima-my/main/docs/gifs/drive.gif" alt="A bus creeps along behind cars, then a blue bus lane opens up and it drives off towards Kuala Lumpur" width="100%"></a>
 
-Pavements, crossings, shade and buses. [Fix this street yourself](https://7ymera.github.io/#street), or read [Jalan Kita](https://kakilima-my.vercel.app/jalan-kita), the plan to get there by 2036.
+Pavements, crossings, shade and buses. [Drive my bus](https://kakilima-my.vercel.app/3d/drive), [fix this street yourself](https://7ymera.github.io/#street), or read [Jalan Kita](https://kakilima-my.vercel.app/jalan-kita), the plan to get there by 2036.
 
 ## Side projects
 
@@ -62,8 +62,8 @@ Pavements, crossings, shade and buses. [Fix this street yourself](https://7ymera
 
 ## Right now
 
-- Growing **[Mind the Train](https://mindthetrain-my.vercel.app)**: four imagined lines now share one site, and LRT Elmina is the newest.
-- Working on **[KakiLima](https://kakilima-my.vercel.app)**, my plan for streets you can cross without luck.
+- Growing **[Mind the Train](https://mindthetrain-my.vercel.app)**: six imagined lines now share one site.
+- Working on **[KakiLima](https://kakilima-my.vercel.app)**, my ideas for safer streets.
 - Adding to **[7ymera.github.io](https://7ymera.github.io)**. The newest part is [a nuclear plant by the sea that you can fly to](https://7ymera.github.io/flight/#reactor).
 - Learning **Mandarin**, one weekly class at a time.
 
