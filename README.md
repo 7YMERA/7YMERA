@@ -36,6 +36,12 @@ My ideas for safer streets in Malaysia, with Jalan Kita, the plan to get there b
 
 Six railways Malaysia could have, with stations in 3D. Independent concepts, not official projects.
 
+### [halcyon](https://halcyon-xy.vercel.app)
+
+<a href="https://halcyon-xy.vercel.app"><img src="videos/halcyon.webp" alt="A kingfisher flies past a train and a power station, and comes up out of the sea at sunrise" width="100%"></a>
+
+My lab: one flight behind a kingfisher, from orbit to a nest at sunrise. Every stop is a skill you can play with.
+
 ## What I care about
 
 ### Nuclear energy
@@ -54,11 +60,10 @@ Railways I drew up myself: [KTM Selat and KBK](https://mindthetrain-my.vercel.ap
 
 <a href="https://kakilima-my.vercel.app/3d/drive"><img src="https://raw.githubusercontent.com/7YMERA/kakilima-my/main/docs/gifs/drive.gif" alt="A bus picks people up in a jammed neighbourhood street, drives through town in its own blue lane, then heads into Kuala Lumpur from the driver's seat" width="100%"></a>
 
-Pavements, crossings, shade and buses. [Drive my bus](https://kakilima-my.vercel.app/3d/drive), [fix this street yourself](https://7ymera.github.io/#street), or read [Jalan Kita](https://kakilima-my.vercel.app/jalan-kita), the plan to get there by 2036.
+Pavements, crossings, shade and buses. [Drive my bus](https://kakilima-my.vercel.app/3d/drive), [fix this street yourself](https://7ymera.github.io/buildings/#street), or read [Jalan Kita](https://kakilima-my.vercel.app/jalan-kita), the plan to get there by 2036.
 
 ## Side projects
 
-- [Halcyon](https://halcyon-xmr.vercel.app): a 3D descent from orbit to Kuala Lumpur.
 - [MyLokalEvent](https://mylokalevent.vercel.app): local events across Malaysia, in BM and EN. [Code](https://github.com/7YMERA/mylokalevent-v2)
 - [TaskMatch](https://taskmatch-umber.vercel.app): the right person for each task, with a score that explains itself. [Code](https://github.com/7YMERA/taskmatch-v2)
 - [SMK Subang Data Dashboard](https://github.com/7YMERA/dashboard-smksubang-portfolio): used daily by about 150 teachers.
