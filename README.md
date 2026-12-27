@@ -38,7 +38,7 @@ Six railways Malaysia could have, with stations in 3D. Independent concepts, not
 
 ### [halcyon](https://halcyon-xy.vercel.app)
 
-<a href="https://halcyon-xy.vercel.app"><img src="videos/halcyon.webp" alt="A kingfisher flies past a train and a power station, and comes up out of the sea at sunrise" width="100%"></a>
+<a href="https://halcyon-xy.vercel.app"><img src="videos/halcyon-2.webp" alt="A train in the rain turns to glass under a flying kingfisher. She rounds two cooling towers, chases fish under water and bursts out of the sea at sunrise" width="100%"></a>
 
 My lab: one flight behind a kingfisher, from orbit to a nest at sunrise. Every stop is a skill you can play with.
 
