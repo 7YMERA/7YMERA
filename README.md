@@ -1,4 +1,8 @@
 <p align="center">
+  <a href="https://7ymera.github.io"><img src="logo.webp" alt="The 7YMERA logo: a glass \7 over the Earth" width="150"></a>
+</p>
+
+<p align="center">
   <img src="banner-bolt-2.jpg" alt="Alif Najmi, behind the Kuala Lumpur skyline. A lightning bolt between the Petronas Twin Towers splits the city into golden hour on the left and night on the right." width="100%">
 </p>
 
